@@ -113,7 +113,7 @@ export function MenuContent({ initial }: { initial: string }) {
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <h2>{section.section}</h2>
-                {section.section === "SHISHAS" && (
+                {section.section === "SHISHA" && (
                   <p>Finde deinen Lieblingsgeschmack.</p>
                 )}
               </div>

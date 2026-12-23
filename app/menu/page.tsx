@@ -4,7 +4,7 @@ import MenuExplorer, { MenuContent } from "@/components/menu-explorer";
 import { pageMetadata } from "@/lib/site";
 export const metadata: Metadata = pageMetadata(
   "Karte – Shisha, Cocktails & Snacks",
-  "Entdecke die Staionbar-Karte in Wohlen: Shishas, Cocktails, alkoholfreie Drinks, Food und Süsses mit Preisen in CHF.",
+  "Entdecke die Staionbar-Karte in Wohlen: Shisha, Cocktails, alkoholfreie Drinks, Food und Süsses mit Preisen in CHF.",
   "/menu",
 );
 export default function MenuPage() {
@@ -17,7 +17,7 @@ export default function MenuPage() {
           <br />
           <em>Dein Abend.</em>
         </h1>
-        <p>Lieblingsdrinks, feine Shishas und etwas für den kleinen Hunger.</p>
+        <p>Lieblingsdrinks, feine Shisha und etwas für den kleinen Hunger.</p>
       </div>
       <Suspense fallback={<MenuContent initial="Alle" />}>
         <MenuExplorer />

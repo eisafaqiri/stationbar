@@ -178,7 +178,7 @@ export const rum = {
   items: [
     { code: "#RU1", name: "Bacardi carta Blanca 4cl", price: 12.0 },
     { code: "#RU2", name: "Bacardi 4Y. 4cl", price: 14.0 },
-    { code: "#RU3", name: "Habana Club 7Y. 4cl", price: 14.0 },
+    { code: "#RU3", name: "Havana Club 7Y. 4cl", price: 14.0 },
     { code: "#RU4", name: "Bacardi 8Y. 4cl", price: 16.0 },
   ],
 };
@@ -234,13 +234,13 @@ export const shots = {
     { code: "#SH1", name: "Tequila El Jimador 2 cl", price: 7.0 },
     { code: "#SH2", name: "Jägermeister 2cl", price: 7.0 },
     { code: "#SH3", name: "Berliner Luft 2cl", price: 7.0 },
-    { code: "#SH4", name: "Sambuca Molinari", price: 7.0 },
-    { code: "#SH5", name: "Limoncello", price: 7.0 },
+    { code: "#SH4", name: "Sambuca Molinari 2cl", price: 7.0 },
+    { code: "#SH5", name: "Limoncello 2cl", price: 7.0 },
   ],
 };
 
 export const shishas = {
-  section: "SHISHAS",
+  section: "SHISHA",
   items: [
     { code: "#S1", name: "Africa Queen", price: 22.0 },
     { code: "#S2", name: "Absolut Zero", price: 22.0 },
@@ -264,8 +264,8 @@ export const shishas = {
     { code: "#S20", name: "Okolom", price: 22.0 },
     { code: "#S21", name: "Blackbox", price: 22.0 },
     { code: "#S22", name: "Coca Cola Shisha", price: 22.0 },
-    { code: "#S23", name: "Neue Kopf", price: 22.0 },
-    { code: "#S24", name: "Früchte Shisha", price: 22.0 },
+    { code: "#S23", name: "Neue Kopf", price: 15.0 },
+    { code: "#S24", name: "Früchte Shisha", price: 80.0 },
     { code: "#S25", name: "Blueberry", price: 22.0 },
     { code: "#S26", name: "FFM 69", price: 22.0 },
     {
